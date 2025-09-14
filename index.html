@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Features Showcase</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+   <link rel="stylesheet" href="style.css">
+</head>
+<>
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="themeToggle">
+        <i class="fas fa-moon"></i>
+    </button>
+
+    <header>
+        <h1>Interactive Features Showcase</h1>
+        <p>Explore these interactive components built with JavaScript</p>
+    </header>
+
+    <div class="container">
+        <div class="features">
+            <!-- Dark/Light Mode Toggle -->
+            <section class="section">
+                <h2><i class="fas fa-palette"></i> Theme Switcher</h2>
+                <p>Toggle between light and dark mode for comfortable browsing in any lighting condition.</p>
+                <button class="btn btn-primary" id="themeBtn">
+                    <i class="fas fa-moon"></i> Switch to Dark Mode
+                </button>
+            </section>
+
+            <!-- Counter Game -->
+            <section class="section">
+                <h2><i class="fas fa-gamepad"></i> Click Counter Game</h2>
+                <p>How many clicks can you get in 10 seconds? Test your speed!</p>
+                <div class="counter">
+                    <div class="counter-value" id="counterValue">0</div>
+                    <div class="counter-buttons">
+                        <button class="btn btn-primary" id="incrementBtn">
+                            <i class="fas fa-plus"></i> Click Me!
+                        </button>
+                        <button class="btn btn-danger" id="resetBtn">
+                            <i class="fas fa-redo"></i> Reset
+                        </button>
+                    </div>
+                    <p id="timer" style="margin-top: 1rem;">Time: 10s</p>
+                </div>
+            </section>
+
+            <!-- FAQ Section -->
+            <section class="section">
+                <h2><i class="fas fa-question-circle"></i> FAQ Section</h2>
+                <p>Click on questions to reveal answers. Perfect for organizing information.</p>
+                <div class="faq">
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            What is JavaScript used for?
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            JavaScript is a programming language primarily used for creating interactive and dynamic content on websites. It runs in web browsers and enables features like animations, form validation, and interactive maps.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            What are event listeners?
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            Event listeners are functions in JavaScript that wait for a specific event to occur, such as a click, mouse movement, or keyboard input. When the event happens, the function executes, allowing for interactive web pages.
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question">
+                            What is DOM manipulation?
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                        <div class="faq-answer">
+                            DOM manipulation refers to using JavaScript to modify the Document Object Model (DOM) of a web page. This includes changing text, altering styles, adding or removing elements, and responding to user interactions.
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Dropdown Menu -->
+            <section class="section">
+                <h2><i class="fas fa-bars"></i> Dropdown Menu</h2>
+                <p>A customizable dropdown menu perfect for navigation or options selection.</p>
+                <div class="dropdown">
+                    <button class="dropdown-toggle">
+                        <i class="fas fa-user"></i> Select Option
+                        <i class="fas fa-caret-down"></i>
+                    </button>
+                    <div class="dropdown-menu">
+                        <div class="dropdown-item">
+                            <i class="fas fa-user"></i> Profile
+                        </div>
+                        <div class="dropdown-item">
+                            <i class="fas fa-cog"></i> Settings
+                        </div>
+                        <div class="dropdown-item">
+                            <i class="fas fa-bell"></i> Notifications
+                        </div>
+                        <div class="dropdown-item">
+                            <i class="fas fa-sign-out-alt"></i> Logout
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Tabbed Interface -->
+            <section class="section section-full">
+                <h2><i class="fas fa-folder"></i> Tabbed Interface</h2>
+                <p>Organize content into easily navigable tabs to save space and improve user experience.</p>
+                <div class="tabs">
+                    <div class="tab active" data-tab="tab1">HTML</div>
+                    <div class="tab" data-tab="tab2">CSS</div>
+                    <div class="tab" data-tab="tab3">JavaScript</div>
+                </div>
+                <div class="tab-content active" id="tab1">
+                    <h3>HyperText Markup Language</h3>
+                    <p>HTML is the standard markup language for documents designed to be displayed in a web browser. It defines the structure and content of web pages.</p>
+                </div>
+                <div class="tab-content" id="tab2">
+                    <h3>Cascading Style Sheets</h3>
+                    <p>CSS is a style sheet language used for describing the presentation of a document written in HTML. CSS describes how elements should be rendered on screen.</p>
+                </div>
+                <div class="tab-content" id="tab3">
+                    <h3>JavaScript</h3>
+                    <p>JavaScript is a programming language that enables interactive web pages. It is an essential part of web applications and is supported by all modern web browsers.</p>
+                </div>
+            </section>
+        </div>
+    </div>
+
+
+    <div class="container">
+        <header>
+            <h1>Create Your Account</h1>
+            <p class="subtitle">Join our community and start your journey</p>
+        </header>
+        
+        <div class="form-container">
+            <form id="registrationForm">
+                <div class="form-group">
+                    <label for="fullName">Full Name</label>
+                    <div class="input-with-icon">
+                        <i class="input-icon fas fa-user"></i>
+                        <input type="text" id="fullName" placeholder="Enter your full name">
+                        <i class="error-icon fas fa-exclamation-circle"></i>
+                        <i class="success-icon fas fa-check-circle"></i>
+                    </div>
+                    <div class="error-message">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Please enter your full name (min 2 characters)</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <div class="input-with-icon">
+                        <i class="input-icon fas fa-envelope"></i>
+                        <input type="email" id="email" placeholder="Enter your email address">
+                        <i class="error-icon fas fa-exclamation-circle"></i>
+                        <i class="success-icon fas fa-check-circle"></i>
+                    </div>
+                    <div class="error-message">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Please enter a valid email address</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <div class="input-with-icon">
+                        <i class="input-icon fas fa-phone"></i>
+                        <input type="tel" id="phone" placeholder="Enter your phone number">
+                        <i class="error-icon fas fa-exclamation-circle"></i>
+                        <i class="success-icon fas fa-check-circle"></i>
+                    </div>
+                    <div class="error-message">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Please enter a valid 10-digit phone number</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="password">Password</label>
+                    <div class="input-with-icon">
+                        <i class="input-icon fas fa-lock"></i>
+                        <input type="password" id="password" placeholder="Create a strong password">
+                        <i class="password-toggle fas fa-eye"></i>
+                        <i class="error-icon fas fa-exclamation-circle"></i>
+                        <i class="success-icon fas fa-check-circle"></i>
+                    </div>
+                    <div class="error-message">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Password must be at least 8 characters with uppercase, lowercase, number, and special character</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="confirmPassword">Confirm Password</label>
+                    <div class="input-with-icon">
+                        <i class="input-icon fas fa-lock"></i>
+                        <input type="password" id="confirmPassword" placeholder="Confirm your password">
+                        <i class="password-toggle fas fa-eye"></i>
+                        <i class="error-icon fas fa-exclamation-circle"></i>
+                        <i class="success-icon fas fa-check-circle"></i>
+                    </div>
+                    <div class="error-message">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Passwords do not match</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="country">Country</label>
+                    <div class="input-with-icon">
+                        <i class="input-icon fas fa-globe"></i>
+                        <select id="country">
+                            <option value="">Select your country</option>
+                            <option value="USA">United States</option>
+                            <option value="UK">United Kingdom</option>
+                            <option value="Canada">Canada</option>
+                            <option value="Australia">Australia</option>
+                            <option value="Germany">Germany</option>
+                            <option value="France">France</option>
+                            <option value="Kenya">Kenya</option>
+                        </select>
+                        <i class="error-icon fas fa-exclamation-circle"></i>
+                        <i class="success-icon fas fa-check-circle"></i>
+                    </div>
+                    <div class="error-message">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <span>Please select your country</span>
+                    </div>
+                </div>
+                
+                <div class="terms">
+                    <input type="checkbox" id="terms">
+                    <label for="terms">I agree to the <a href="#">Terms and Conditions</a> and <a href="#">Privacy Policy</a></label>
+                </div>
+                
+                <button type="submit" class="btn">
+                    <i class="fas fa-user-plus"></i> Create Account
+                </button>
+            </form>
+            
+            <div class="success-message" id="successMessage">
+                <i class="fas fa-check-circle"></i>
+                <h3>Registration Successful!</h3>
+                <p>Thank you for joining our community. A verification email has been sent to your inbox.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Created with HTML, CSS, and JavaScript | Interactive Features Showcase</p>
+    </footer>
+</body>
+<script src="script.js"></script>
+</html>
